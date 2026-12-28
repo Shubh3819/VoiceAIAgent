@@ -1,0 +1,20 @@
+Q: What happens after I confirm my repair appointment?
+A: After confirmation, our service team collects the appliance problem, a nearby address landmark, and your preferred time slot. A technician is assigned after availability and service requirements are checked.
+
+Q: Can I reschedule my appointment?
+A: Yes. You can request a different time slot. The new slot must be checked for availability before the appointment is changed.
+
+Q: Can I cancel my appointment?
+A: Yes. You can cancel your appointment. The released slot may be offered to another customer.
+
+Q: What happens if I miss the confirmation call?
+A: Your appointment is not automatically cancelled. The system records the missed call and can schedule another attempt.
+
+Q: What should I do if my appliance produces a burning smell or smoke?
+A: Stop using the appliance if safe to do so. Do not attempt to open or repair it. If there is smoke or fire, move away and contact emergency services where appropriate. The case must be escalated to a human operator.
+
+Q: Can I request a specific technician?
+A: You can express a preference, but technician assignment depends on availability, appliance skills, service area, and schedule.
+
+Q: What languages does the service support?
+A: The automated detail collection system accepts English, Hindi, and Hinglish messages.

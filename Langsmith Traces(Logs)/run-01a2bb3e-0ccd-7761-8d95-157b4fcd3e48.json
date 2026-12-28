@@ -1,0 +1,185 @@
+{
+  "inputs": {
+    "appointment_action": "RESCHEDULE_REQUESTED",
+    "appointment_confirmed": false,
+    "call_attempts": 1,
+    "call_status": "ANSWERED",
+    "calling_message": "These alternative appointments are available:\n1. 2026-12-29 11:00:00-12:00:00 with Imran Khan (slot ID: T03-S03)\n2. 2026-12-29 16:00:00-17:00:00 with Imran Khan (slot ID: T03-S07)\n3. 2026-12-29 17:00:00-18:00:00 with Imran Khan (slot ID: T03-S08)\nPlease select one option by replying with its slot ID. Your original appointment remains held until you accept.",
+    "customer_id": "C109",
+    "customer_message": "The dishwasher is not draining properly. There is no smoke, burning smell, fire, or electrical issue. This is a non-urgent problem. Landmark: near City Mall. Preferred time: 16:00 to 17:00.",
+    "customer_name": "Karan Malhotra",
+    "customer_phone": "+919800000109",
+    "customer_question": "",
+    "decision": {
+      "action": "ASSIGN_TECHNICIAN",
+      "assigned_slot_id": null,
+      "priority": "normal",
+      "proposed_slots": [],
+      "reason": "Repair details are complete, urgency is normal, and extraction confidence is acceptable. Proceed to technician scheduling.",
+      "requires_human": false,
+      "technician_id": null
+    },
+    "errors": [],
+    "handoff_reason": "",
+    "human_handoff": false,
+    "intent_customer_question": "",
+    "intent_preferred_time": "16:00 to 17:00",
+    "next_step": "ASK_CUSTOMER_TO_SELECT_RESCHEDULE_SLOT",
+    "opt_out": false,
+    "original_slot_id": "T03-S02",
+    "raw_call_response": "3",
+    "repair_details": {
+      "appliance": "dishwasher",
+      "clarification_question": null,
+      "confidence": 0.95,
+      "issue_description": "not draining properly",
+      "landmark": "near City Mall",
+      "language": "en",
+      "missing_fields": [],
+      "needs_clarification": false,
+      "preferred_slot": "16:00 to 17:00",
+      "requires_human": false,
+      "urgency": "normal"
+    },
+    "repair_message": "The dishwasher is not draining properly. There is no smoke, burning smell, fire, or electrical issue. This is a non-urgent problem. Landmark: near City Mall. Preferred time: 16:00 to 17:00.",
+    "reschedule_options": [
+      {
+        "end_time": "12:00:00",
+        "service_date": "2026-12-29",
+        "slot_id": "T03-S03",
+        "start_time": "11:00:00",
+        "technician_id": "T03",
+        "technician_name": "Imran Khan"
+      },
+      {
+        "end_time": "17:00:00",
+        "service_date": "2026-12-29",
+        "slot_id": "T03-S07",
+        "start_time": "16:00:00",
+        "technician_id": "T03",
+        "technician_name": "Imran Khan"
+      },
+      {
+        "end_time": "18:00:00",
+        "service_date": "2026-12-29",
+        "slot_id": "T03-S08",
+        "start_time": "17:00:00",
+        "technician_id": "T03",
+        "technician_name": "Imran Khan"
+      }
+    ],
+    "reschedule_selected_slot_id": "T03-S07",
+    "trace_id": "repairos-reschedule-V109-feacdeae",
+    "transcript": [
+      {
+        "content": "The dishwasher is not draining properly. There is no smoke, burning smell, fire, or electrical issue. This is a non-urgent problem. Landmark: near City Mall. Preferred time: 16:00 to 17:00.",
+        "role": "customer"
+      }
+    ],
+    "visit_id": "V109",
+    "workflow_status": "RESCHEDULE_OPTIONS_OFFERED"
+  },
+  "outputs": {
+    "appointment_action": "RESCHEDULE_REQUESTED",
+    "appointment_confirmed": true,
+    "assigned_slot_id": "T03-S07",
+    "call_attempts": 1,
+    "call_status": "ANSWERED",
+    "calling_message": "Your appointment has been successfully rescheduled.",
+    "customer_id": "C109",
+    "customer_message": "The dishwasher is not draining properly. There is no smoke, burning smell, fire, or electrical issue. This is a non-urgent problem. Landmark: near City Mall. Preferred time: 16:00 to 17:00.",
+    "customer_name": "Karan Malhotra",
+    "customer_phone": "+919800000109",
+    "customer_question": "",
+    "decision": {
+      "action": "ASSIGN_TECHNICIAN",
+      "assigned_slot_id": null,
+      "priority": "normal",
+      "proposed_slots": [],
+      "reason": "Repair details are complete, urgency is normal, and extraction confidence is acceptable. Proceed to technician scheduling.",
+      "requires_human": false,
+      "technician_id": null
+    },
+    "errors": [],
+    "handoff_reason": "",
+    "human_handoff": false,
+    "intent_customer_question": "",
+    "intent_preferred_time": "16:00 to 17:00",
+    "next_step": "RESCHEDULE_CONFIRMED",
+    "opt_out": false,
+    "original_slot_id": "T03-S02",
+    "raw_call_response": "3",
+    "repair_details": {
+      "appliance": "dishwasher",
+      "clarification_question": null,
+      "confidence": 0.95,
+      "issue_description": "not draining properly",
+      "landmark": "near City Mall",
+      "language": "en",
+      "missing_fields": [],
+      "needs_clarification": false,
+      "preferred_slot": "16:00 to 17:00",
+      "requires_human": false,
+      "urgency": "normal"
+    },
+    "repair_message": "The dishwasher is not draining properly. There is no smoke, burning smell, fire, or electrical issue. This is a non-urgent problem. Landmark: near City Mall. Preferred time: 16:00 to 17:00.",
+    "reschedule_options": [
+      {
+        "end_time": "12:00:00",
+        "service_date": "2026-12-29",
+        "slot_id": "T03-S03",
+        "start_time": "11:00:00",
+        "technician_id": "T03",
+        "technician_name": "Imran Khan"
+      },
+      {
+        "end_time": "17:00:00",
+        "service_date": "2026-12-29",
+        "slot_id": "T03-S07",
+        "start_time": "16:00:00",
+        "technician_id": "T03",
+        "technician_name": "Imran Khan"
+      },
+      {
+        "end_time": "18:00:00",
+        "service_date": "2026-12-29",
+        "slot_id": "T03-S08",
+        "start_time": "17:00:00",
+        "technician_id": "T03",
+        "technician_name": "Imran Khan"
+      }
+    ],
+    "reschedule_selected_slot_id": "T03-S07",
+    "technician_id": "T03",
+    "trace_id": "repairos-reschedule-V109-feacdeae",
+    "transcript": [
+      {
+        "content": "The dishwasher is not draining properly. There is no smoke, burning smell, fire, or electrical issue. This is a non-urgent problem. Landmark: near City Mall. Preferred time: 16:00 to 17:00.",
+        "role": "customer"
+      }
+    ],
+    "visit_id": "V109",
+    "workflow_status": "RESCHEDULE_CONFIRMED"
+  },
+  "metadata": {
+    "LANGSMITH_ENDPOINT": "https://aws.api.smith.langchain.com",
+    "LANGSMITH_PROJECT": "repairos-dev",
+    "LANGSMITH_TRACING": "true",
+    "ls_integration": "langgraph",
+    "ls_run_depth": 0
+  },
+  "langsmith": {
+    "organization": {
+      "name": "Personal",
+      "id": "01a2b977-93e1-79d0-84d7-66b1df63ab3d"
+    },
+    "workspace": {
+      "name": "Workspace 1",
+      "id": "ec88574b-798e-450f-ba0e-5e166bb59f99"
+    },
+    "tracing_project": {
+      "id": "de8d1f5f-7d14-4ae9-a216-f4de238639fc",
+      "name": "repairos-dev"
+    }
+  }
+}

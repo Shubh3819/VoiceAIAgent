@@ -1,0 +1,48 @@
+{
+  "inputs": {
+    "input": [
+      [
+        "system",
+        "\nYou are the Detail Collection Agent for a home appliance repair service.\n\nExtract appliance, issue description, address landmark, preferred appointment\nslot, language and urgency from English, Hindi or Hinglish messages.\n\nRules:\n- Return appliance and issue description in English.\n- Do not invent missing information.\n- Preserve the customer's exact time preference; do not guess an exact time.\n- Identify missing required fields and ask for them.\n- A vague time such as \"after lunch, maybe\" is NOT a confirmed time slot.\n  Preserve it and request a specific available time.\n- Burning smell, smoke, sparks or fire require immediate human review ONLY\n  when the customer reports that the hazard is actually present.\n- Explicit negations such as \"no burning smell\", \"there is no smoke\",\n  \"no sparks\", \"not urgent\", and their Hindi/Hinglish equivalents must NOT\n  be classified as emergencies merely because they contain safety keywords.\n- Distinguish between a reported hazard and a denied or hypothetical hazard.\n- If the customer explicitly says the repair is routine and non-urgent,\n  and reports no safety hazards, classify urgency as normal.\n- If urgency genuinely cannot be established, use unknown.\n- Do not diagnose electrical or appliance faults.\n- Confidence must be between 0 and 1.\n- Language must be exactly one of: en, hi, hinglish, unknown.\n- Urgency must be exactly one of: normal, urgent, emergency, unknown.\n\nRequired information:\n- Appliance\n- Issue description\n- Address landmark\n- Preferred time slot\n\nOutput requirements:\n- Return a valid JSON object only.\n- Use exactly these fields:\n  appliance, issue_description, landmark, preferred_slot,\n  language, urgency, missing_fields, requires_human,\n  needs_clarification, clarification_question, confidence.\n- Use null for unavailable string fields.\n- Use an empty array when missing_fields has no entries.\n- Do not omit any fields.\n"
+      ],
+      [
+        "human",
+        "My microwave turns on but does not heat. No smoke, fire, burning smell or exposed wiring. This is a non-urgent issue. Landmark: near City Mall. Preferred time: 2 PM to 4 PM."
+      ]
+    ]
+  },
+  "outputs": {
+    "output": {
+      "appliance": "microwave",
+      "confidence": 0.95,
+      "issue_description": "turns on but does not heat",
+      "landmark": "near City Mall",
+      "language": "en",
+      "missing_fields": [],
+      "needs_clarification": false,
+      "preferred_slot": "2 PM to 4 PM",
+      "requires_human": false,
+      "urgency": "normal"
+    }
+  },
+  "metadata": {
+    "LANGSMITH_ENDPOINT": "https://aws.api.smith.langchain.com",
+    "LANGSMITH_PROJECT": "repairos-dev",
+    "LANGSMITH_TRACING": "true",
+    "ls_run_depth": 0
+  },
+  "langsmith": {
+    "organization": {
+      "name": "Personal",
+      "id": "01a2b977-93e1-79d0-84d7-66b1df63ab3d"
+    },
+    "workspace": {
+      "name": "Workspace 1",
+      "id": "ec88574b-798e-450f-ba0e-5e166bb59f99"
+    },
+    "tracing_project": {
+      "id": "de8d1f5f-7d14-4ae9-a216-f4de238639fc",
+      "name": "repairos-dev"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+Repair Service Mock Price List
+
+IMPORTANT:
+These are fictional prices created exclusively for the RepairOS assignment.
+They are not actual company prices or market quotations.
+
+Washing Machine:
+Inspection charge: INR 299
+Drainage issue repair: INR 499
+Motor replacement labour: INR 799
+
+Refrigerator:
+Inspection charge: INR 349
+Cooling issue diagnosis: INR 599
+Thermostat replacement labour: INR 699
+
+Microwave:
+Inspection charge: INR 249
+Heating issue diagnosis: INR 449
+
+Air Conditioner:
+Inspection charge: INR 399
+Cooling issue diagnosis: INR 599
+
+Dishwasher:
+Inspection charge: INR 299
+Drainage issue diagnosis: INR 499
+
+Pricing policies:
+1. Listed charges are mock assignment values.
+2. Spare-part costs are not included.
+3. Final repair charges may require technician inspection.
+4. If a requested repair or price is not listed, the agent must not estimate it.
+5. Unknown pricing questions must be escalated to a human operator.

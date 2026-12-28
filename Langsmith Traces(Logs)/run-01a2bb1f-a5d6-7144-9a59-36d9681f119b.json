@@ -1,0 +1,89 @@
+{
+  "inputs": {
+    "call_attempts": 0,
+    "customer_id": "C108",
+    "customer_message": "My microwave turns on but does not heat. There is no smoke, fire, burning smell or exposed wiring. Landmark: near City Mall. Preferred time: afternoon. This is a non-urgent issue.",
+    "customer_name": "Pooja Rao",
+    "customer_phone": "+919800000108",
+    "errors": [],
+    "opt_out": false,
+    "original_slot_id": "T03-S01",
+    "raw_call_response": "3",
+    "trace_id": "repairos-reschedule-V108-18da520b",
+    "transcript": [],
+    "visit_id": "V108"
+  },
+  "outputs": {
+    "appointment_action": "RESCHEDULE_REQUESTED",
+    "call_attempts": 1,
+    "call_status": "ANSWERED",
+    "calling_message": "Could you please specify a more precise time for the appointment?",
+    "customer_id": "C108",
+    "customer_message": "My microwave turns on but does not heat. There is no smoke, fire, burning smell or exposed wiring. Landmark: near City Mall. Preferred time: afternoon. This is a non-urgent issue.",
+    "customer_name": "Pooja Rao",
+    "customer_phone": "+919800000108",
+    "customer_question": "",
+    "decision": {
+      "action": "NEEDS_CLARIFICATION",
+      "assigned_slot_id": null,
+      "priority": "normal",
+      "proposed_slots": [],
+      "reason": "Required repair information is missing: ",
+      "requires_human": false,
+      "technician_id": null
+    },
+    "errors": [],
+    "handoff_reason": "",
+    "human_handoff": false,
+    "intent_customer_question": "",
+    "intent_preferred_time": "afternoon",
+    "next_step": "ASK_CUSTOMER_FOR_CLARIFICATION",
+    "opt_out": false,
+    "original_slot_id": "T03-S01",
+    "raw_call_response": "3",
+    "repair_details": {
+      "appliance": "microwave",
+      "clarification_question": "Could you please specify a more precise time for the appointment?",
+      "confidence": 0.95,
+      "issue_description": "turns on but does not heat",
+      "landmark": "near City Mall",
+      "language": "en",
+      "missing_fields": [],
+      "needs_clarification": true,
+      "preferred_slot": "afternoon",
+      "requires_human": false,
+      "urgency": "normal"
+    },
+    "repair_message": "My microwave turns on but does not heat. There is no smoke, fire, burning smell or exposed wiring. Landmark: near City Mall. Preferred time: afternoon. This is a non-urgent issue.",
+    "trace_id": "repairos-reschedule-V108-18da520b",
+    "transcript": [
+      {
+        "content": "My microwave turns on but does not heat. There is no smoke, fire, burning smell or exposed wiring. Landmark: near City Mall. Preferred time: afternoon. This is a non-urgent issue.",
+        "role": "customer"
+      }
+    ],
+    "visit_id": "V108",
+    "workflow_status": "NEEDS_CLARIFICATION"
+  },
+  "metadata": {
+    "LANGSMITH_ENDPOINT": "https://aws.api.smith.langchain.com",
+    "LANGSMITH_PROJECT": "repairos-dev",
+    "LANGSMITH_TRACING": "true",
+    "ls_integration": "langgraph",
+    "ls_run_depth": 0
+  },
+  "langsmith": {
+    "organization": {
+      "name": "Personal",
+      "id": "01a2b977-93e1-79d0-84d7-66b1df63ab3d"
+    },
+    "workspace": {
+      "name": "Workspace 1",
+      "id": "ec88574b-798e-450f-ba0e-5e166bb59f99"
+    },
+    "tracing_project": {
+      "id": "de8d1f5f-7d14-4ae9-a216-f4de238639fc",
+      "name": "repairos-dev"
+    }
+  }
+}

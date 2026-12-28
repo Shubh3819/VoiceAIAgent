@@ -1,0 +1,170 @@
+[
+  {
+    "slot_id": "T01-S01",
+    "technician_id": "T01",
+    "date": "TOMORROW",
+    "time_window": "09:00-10:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T01-S02",
+    "technician_id": "T01",
+    "date": "TOMORROW",
+    "time_window": "10:00-11:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T01-S03",
+    "technician_id": "T01",
+    "date": "TOMORROW",
+    "time_window": "11:00-12:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T01-S04",
+    "technician_id": "T01",
+    "date": "TOMORROW",
+    "time_window": "12:00-13:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T01-S05",
+    "technician_id": "T01",
+    "date": "TOMORROW",
+    "time_window": "14:00-15:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T01-S06",
+    "technician_id": "T01",
+    "date": "TOMORROW",
+    "time_window": "15:00-16:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T01-S07",
+    "technician_id": "T01",
+    "date": "TOMORROW",
+    "time_window": "16:00-17:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T01-S08",
+    "technician_id": "T01",
+    "date": "TOMORROW",
+    "time_window": "17:00-18:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T02-S01",
+    "technician_id": "T02",
+    "date": "TOMORROW",
+    "time_window": "09:00-10:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T02-S02",
+    "technician_id": "T02",
+    "date": "TOMORROW",
+    "time_window": "10:00-11:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T02-S03",
+    "technician_id": "T02",
+    "date": "TOMORROW",
+    "time_window": "11:00-12:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T02-S04",
+    "technician_id": "T02",
+    "date": "TOMORROW",
+    "time_window": "12:00-13:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T02-S05",
+    "technician_id": "T02",
+    "date": "TOMORROW",
+    "time_window": "14:00-15:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T02-S06",
+    "technician_id": "T02",
+    "date": "TOMORROW",
+    "time_window": "15:00-16:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T02-S07",
+    "technician_id": "T02",
+    "date": "TOMORROW",
+    "time_window": "16:00-17:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T02-S08",
+    "technician_id": "T02",
+    "date": "TOMORROW",
+    "time_window": "17:00-18:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T03-S01",
+    "technician_id": "T03",
+    "date": "TOMORROW",
+    "time_window": "09:00-10:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T03-S02",
+    "technician_id": "T03",
+    "date": "TOMORROW",
+    "time_window": "10:00-11:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T03-S03",
+    "technician_id": "T03",
+    "date": "TOMORROW",
+    "time_window": "11:00-12:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T03-S04",
+    "technician_id": "T03",
+    "date": "TOMORROW",
+    "time_window": "12:00-13:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T03-S05",
+    "technician_id": "T03",
+    "date": "TOMORROW",
+    "time_window": "14:00-15:00",
+    "status": "BOOKED"
+  },
+  {
+    "slot_id": "T03-S06",
+    "technician_id": "T03",
+    "date": "TOMORROW",
+    "time_window": "15:00-16:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T03-S07",
+    "technician_id": "T03",
+    "date": "TOMORROW",
+    "time_window": "16:00-17:00",
+    "status": "AVAILABLE"
+  },
+  {
+    "slot_id": "T03-S08",
+    "technician_id": "T03",
+    "date": "TOMORROW",
+    "time_window": "17:00-18:00",
+    "status": "AVAILABLE"
+  }
+]

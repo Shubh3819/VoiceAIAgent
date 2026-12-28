@@ -1,0 +1,89 @@
+{
+  "inputs": {
+    "call_attempts": 0,
+    "customer_id": "C107",
+    "customer_message": "My refrigerator is cooling poorly but there is no burning smell, smoke or electrical issue. Landmark: near City Mall. Preferred time: afternoon.",
+    "customer_name": "Arjun Mehta",
+    "customer_phone": "+919800000107",
+    "errors": [],
+    "opt_out": false,
+    "original_slot_id": "T02-S05",
+    "raw_call_response": "3",
+    "trace_id": "repairos-reschedule-V107-86efd2b2",
+    "transcript": [],
+    "visit_id": "V107"
+  },
+  "outputs": {
+    "appointment_action": "RESCHEDULE_REQUESTED",
+    "call_attempts": 1,
+    "call_status": "ANSWERED",
+    "calling_message": "Certainly. We will collect your preferred alternative time.",
+    "customer_id": "C107",
+    "customer_message": "My refrigerator is cooling poorly but there is no burning smell, smoke or electrical issue. Landmark: near City Mall. Preferred time: afternoon.",
+    "customer_name": "Arjun Mehta",
+    "customer_phone": "+919800000107",
+    "customer_question": "",
+    "decision": {
+      "action": "HUMAN_REVIEW",
+      "assigned_slot_id": null,
+      "priority": "high",
+      "proposed_slots": [],
+      "reason": "The urgency could not be established reliably.",
+      "requires_human": true,
+      "technician_id": null
+    },
+    "errors": [],
+    "handoff_reason": "The urgency could not be established reliably.",
+    "human_handoff": true,
+    "intent_customer_question": "",
+    "intent_preferred_time": "afternoon",
+    "next_step": "HUMAN_REVIEW",
+    "opt_out": false,
+    "original_slot_id": "T02-S05",
+    "raw_call_response": "3",
+    "repair_details": {
+      "appliance": "refrigerator",
+      "clarification_question": "Could you please specify a more precise time for the appointment in the afternoon?",
+      "confidence": 0.95,
+      "issue_description": "cooling poorly",
+      "landmark": "near City Mall",
+      "language": "en",
+      "missing_fields": [],
+      "needs_clarification": true,
+      "preferred_slot": "afternoon",
+      "requires_human": false,
+      "urgency": "unknown"
+    },
+    "repair_message": "My refrigerator is cooling poorly but there is no burning smell, smoke or electrical issue. Landmark: near City Mall. Preferred time: afternoon.",
+    "trace_id": "repairos-reschedule-V107-86efd2b2",
+    "transcript": [
+      {
+        "content": "My refrigerator is cooling poorly but there is no burning smell, smoke or electrical issue. Landmark: near City Mall. Preferred time: afternoon.",
+        "role": "customer"
+      }
+    ],
+    "visit_id": "V107",
+    "workflow_status": "ESCALATED_TO_HUMAN"
+  },
+  "metadata": {
+    "LANGSMITH_ENDPOINT": "https://aws.api.smith.langchain.com",
+    "LANGSMITH_PROJECT": "repairos-dev",
+    "LANGSMITH_TRACING": "true",
+    "ls_integration": "langgraph",
+    "ls_run_depth": 0
+  },
+  "langsmith": {
+    "organization": {
+      "name": "Personal",
+      "id": "01a2b977-93e1-79d0-84d7-66b1df63ab3d"
+    },
+    "workspace": {
+      "name": "Workspace 1",
+      "id": "ec88574b-798e-450f-ba0e-5e166bb59f99"
+    },
+    "tracing_project": {
+      "id": "de8d1f5f-7d14-4ae9-a216-f4de238639fc",
+      "name": "repairos-dev"
+    }
+  }
+}

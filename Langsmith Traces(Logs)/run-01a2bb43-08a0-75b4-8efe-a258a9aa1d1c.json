@@ -1,0 +1,100 @@
+{
+  "inputs": {
+    "customer_id": "C101",
+    "customer_message": "My washing machine is not draining. Landmark is Sector 14 market. Tomorrow after 3 PM.",
+    "customer_name": "Rahul",
+    "customer_question": "What is the inspection charge for a washing machine?",
+    "errors": [],
+    "raw_call_response": "1",
+    "trace_id": "mock-rag-test",
+    "visit_id": "V101"
+  },
+  "outputs": {
+    "appointment_action": "CONFIRMED",
+    "call_attempts": 1,
+    "call_status": "ANSWERED",
+    "calling_message": "The washing machine inspection charge is INR 299.",
+    "customer_id": "C101",
+    "customer_message": "My washing machine is not draining. Landmark is Sector 14 market. Tomorrow after 3 PM.",
+    "customer_name": "Rahul",
+    "customer_question": "What is the inspection charge for a washing machine?",
+    "decision": {
+      "action": "ASSIGN_TECHNICIAN",
+      "assigned_slot_id": null,
+      "priority": "normal",
+      "proposed_slots": [],
+      "reason": "All required details are available.",
+      "requires_human": false,
+      "technician_id": null
+    },
+    "errors": [
+      "PostgreSQL appointment confirmation failed: VISIT_STATUS_RESCHEDULE_REQUESTED"
+    ],
+    "handoff_reason": "PostgreSQL appointment confirmation failed: VISIT_STATUS_RESCHEDULE_REQUESTED",
+    "human_handoff": true,
+    "intent_customer_question": "What is the inspection charge for a washing machine?",
+    "intent_preferred_time": null,
+    "next_step": "HUMAN_REVIEW",
+    "opt_out": false,
+    "rag_answer": "The washing machine inspection charge is INR 299.",
+    "rag_reason": "",
+    "rag_requires_human": false,
+    "rag_sources": [
+      {
+        "category": "pricing",
+        "content": "Inspection charge: INR 299",
+        "source": "pricing.txt"
+      }
+    ],
+    "rag_status": "ANSWERED",
+    "rag_supported": true,
+    "raw_call_response": "1",
+    "repair_details": {
+      "appliance": "Washing Machine",
+      "confidence": 0.95,
+      "issue_description": "Water is not draining",
+      "landmark": "Near Sector 14 market",
+      "language": "en",
+      "missing_fields": [],
+      "needs_clarification": false,
+      "preferred_slot": "15:00-16:00",
+      "requires_human": false,
+      "urgency": "normal"
+    },
+    "repair_message": "My washing machine is not draining. Landmark is Sector 14 market. Tomorrow after 3 PM.",
+    "trace_id": "mock-rag-test",
+    "transcript": [
+      {
+        "content": "What is the inspection charge for a washing machine?",
+        "role": "customer"
+      },
+      {
+        "content": "The washing machine inspection charge is INR 299.",
+        "role": "agent"
+      }
+    ],
+    "visit_id": "V101",
+    "workflow_status": "APPOINTMENT_CONFIRMATION_FAILED"
+  },
+  "metadata": {
+    "LANGSMITH_ENDPOINT": "https://aws.api.smith.langchain.com",
+    "LANGSMITH_PROJECT": "repairos-dev",
+    "LANGSMITH_TRACING": "true",
+    "ls_integration": "langgraph",
+    "ls_run_depth": 0
+  },
+  "langsmith": {
+    "organization": {
+      "name": "Personal",
+      "id": "01a2b977-93e1-79d0-84d7-66b1df63ab3d"
+    },
+    "workspace": {
+      "name": "Workspace 1",
+      "id": "ec88574b-798e-450f-ba0e-5e166bb59f99"
+    },
+    "tracing_project": {
+      "id": "de8d1f5f-7d14-4ae9-a216-f4de238639fc",
+      "name": "repairos-dev"
+    }
+  }
+}

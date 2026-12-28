@@ -1,0 +1,56 @@
+[
+  {
+    "technician_id": "T01",
+    "name": "Ramesh Kumar",
+    "skills": [
+      "Washing Machine",
+      "Refrigerator",
+      "Microwave"
+    ],
+    "service_areas": [
+      "Sector 14",
+      "HUDA City Centre",
+      "Sector 15"
+    ],
+    "working_hours": [
+      "09:00-13:00",
+      "14:00-18:00"
+    ]
+  },
+  {
+    "technician_id": "T02",
+    "name": "Suresh Yadav",
+    "skills": [
+      "Refrigerator",
+      "Air Conditioner",
+      "Washing Machine"
+    ],
+    "service_areas": [
+      "Sector 14",
+      "Sector 29",
+      "DLF Phase 1"
+    ],
+    "working_hours": [
+      "09:00-13:00",
+      "14:00-18:00"
+    ]
+  },
+  {
+    "technician_id": "T03",
+    "name": "Imran Khan",
+    "skills": [
+      "Microwave",
+      "Dishwasher",
+      "Washing Machine"
+    ],
+    "service_areas": [
+      "Sector 15",
+      "Sector 29",
+      "HUDA City Centre"
+    ],
+    "working_hours": [
+      "09:00-13:00",
+      "14:00-18:00"
+    ]
+  }
+]

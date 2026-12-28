@@ -1,0 +1,100 @@
+[
+  {
+    "customer_id": "C101",
+    "name": "Rahul Sharma",
+    "phone": "+919800000101",
+    "language": "en",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C102",
+    "name": "Priya Verma",
+    "phone": "+919800000102",
+    "language": "hi",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C103",
+    "name": "Amit Gupta",
+    "phone": "+919800000103",
+    "language": "hinglish",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C104",
+    "name": "Sneha Das",
+    "phone": "+919800000104",
+    "language": "en",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C105",
+    "name": "Vikram Singh",
+    "phone": "+919800000105",
+    "language": "hi",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C106",
+    "name": "Neha Kapoor",
+    "phone": "+919800000106",
+    "language": "en",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C107",
+    "name": "Arjun Mehta",
+    "phone": "+919800000107",
+    "language": "hinglish",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C108",
+    "name": "Pooja Rao",
+    "phone": "+919800000108",
+    "language": "hi",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C109",
+    "name": "Karan Malhotra",
+    "phone": "+919800000109",
+    "language": "en",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C110",
+    "name": "Isha Banerjee",
+    "phone": "+919800000110",
+    "language": "en",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C201",
+    "name": "Waiting Customer A",
+    "phone": "+919800000201",
+    "language": "en",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C202",
+    "name": "Waiting Customer B",
+    "phone": "+919800000202",
+    "language": "hi",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C203",
+    "name": "Waiting Customer C",
+    "phone": "+919800000203",
+    "language": "hinglish",
+    "call_consent": true
+  },
+  {
+    "customer_id": "C204",
+    "name": "Waiting Customer D",
+    "phone": "+919800000204",
+    "language": "en",
+    "call_consent": true
+  }
+]

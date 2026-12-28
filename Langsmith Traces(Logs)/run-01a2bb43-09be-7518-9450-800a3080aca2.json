@@ -1,0 +1,83 @@
+{
+  "inputs": {
+    "customer_id": "C101",
+    "customer_message": "My washing machine is not draining. Landmark is Sector 14 market. Tomorrow after 3 PM.",
+    "customer_name": "Rahul",
+    "customer_question": "How much does compressor replacement cost?",
+    "errors": [],
+    "raw_call_response": "1",
+    "trace_id": "mock-rag-test",
+    "visit_id": "V101"
+  },
+  "outputs": {
+    "appointment_action": "CONFIRMED",
+    "call_attempts": 1,
+    "call_status": "ANSWERED",
+    "calling_message": "Your question has been forwarded to a human support operator.",
+    "customer_id": "C101",
+    "customer_message": "My washing machine is not draining. Landmark is Sector 14 market. Tomorrow after 3 PM.",
+    "customer_name": "Rahul",
+    "customer_question": "How much does compressor replacement cost?",
+    "errors": [],
+    "handoff_reason": "No reliable pricing information found.",
+    "human_handoff": true,
+    "intent_customer_question": "How much does compressor replacement cost?",
+    "intent_preferred_time": null,
+    "next_step": "HUMAN_REVIEW",
+    "opt_out": false,
+    "rag_answer": null,
+    "rag_reason": "No reliable pricing information found.",
+    "rag_requires_human": true,
+    "rag_sources": [],
+    "rag_status": "HUMAN_REVIEW",
+    "rag_supported": false,
+    "raw_call_response": "1",
+    "repair_details": {
+      "appliance": "Washing Machine",
+      "confidence": 0.95,
+      "issue_description": "Water is not draining",
+      "landmark": "Near Sector 14 market",
+      "language": "en",
+      "missing_fields": [],
+      "needs_clarification": false,
+      "preferred_slot": "15:00-16:00",
+      "requires_human": false,
+      "urgency": "normal"
+    },
+    "repair_message": "My washing machine is not draining. Landmark is Sector 14 market. Tomorrow after 3 PM.",
+    "trace_id": "mock-rag-test",
+    "transcript": [
+      {
+        "content": "How much does compressor replacement cost?",
+        "role": "customer"
+      },
+      {
+        "content": "Your question has been forwarded to a human support operator.",
+        "role": "agent"
+      }
+    ],
+    "visit_id": "V101",
+    "workflow_status": "ESCALATED_TO_HUMAN"
+  },
+  "metadata": {
+    "LANGSMITH_ENDPOINT": "https://aws.api.smith.langchain.com",
+    "LANGSMITH_PROJECT": "repairos-dev",
+    "LANGSMITH_TRACING": "true",
+    "ls_integration": "langgraph",
+    "ls_run_depth": 0
+  },
+  "langsmith": {
+    "organization": {
+      "name": "Personal",
+      "id": "01a2b977-93e1-79d0-84d7-66b1df63ab3d"
+    },
+    "workspace": {
+      "name": "Workspace 1",
+      "id": "ec88574b-798e-450f-ba0e-5e166bb59f99"
+    },
+    "tracing_project": {
+      "id": "de8d1f5f-7d14-4ae9-a216-f4de238639fc",
+      "name": "repairos-dev"
+    }
+  }
+}

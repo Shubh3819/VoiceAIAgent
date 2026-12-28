@@ -1,0 +1,50 @@
+[
+  {
+    "waiting_id": "W201",
+    "customer_id": "C201",
+    "appliance": "Washing Machine",
+    "preferred_slot_ids": [
+      "T01-S05",
+      "T02-S06",
+      "T03-S06"
+    ],
+    "priority": 1,
+    "status": "WAITING"
+  },
+  {
+    "waiting_id": "W202",
+    "customer_id": "C202",
+    "appliance": "Refrigerator",
+    "preferred_slot_ids": [
+      "T01-S06",
+      "T02-S05",
+      "T02-S07"
+    ],
+    "priority": 2,
+    "status": "WAITING"
+  },
+  {
+    "waiting_id": "W203",
+    "customer_id": "C203",
+    "appliance": "Microwave",
+    "preferred_slot_ids": [
+      "T03-S04",
+      "T03-S05",
+      "T01-S07"
+    ],
+    "priority": 3,
+    "status": "WAITING"
+  },
+  {
+    "waiting_id": "W204",
+    "customer_id": "C204",
+    "appliance": "Dishwasher",
+    "preferred_slot_ids": [
+      "T03-S06",
+      "T03-S07",
+      "T01-S08"
+    ],
+    "priority": 4,
+    "status": "WAITING"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "visit_id": "V101",
+    "customer_id": "C101",
+    "appliance": "Washing Machine",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T01-S01",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V102",
+    "customer_id": "C102",
+    "appliance": "Refrigerator",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T01-S02",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V103",
+    "customer_id": "C103",
+    "appliance": "Microwave",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T01-S03",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V104",
+    "customer_id": "C104",
+    "appliance": "Washing Machine",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T01-S05",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V105",
+    "customer_id": "C105",
+    "appliance": "Refrigerator",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T02-S01",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V106",
+    "customer_id": "C106",
+    "appliance": "Air Conditioner",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T02-S02",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V107",
+    "customer_id": "C107",
+    "appliance": "Refrigerator",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T02-S05",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V108",
+    "customer_id": "C108",
+    "appliance": "Microwave",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T03-S01",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V109",
+    "customer_id": "C109",
+    "appliance": "Dishwasher",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T03-S02",
+    "status": "BOOKED"
+  },
+  {
+    "visit_id": "V110",
+    "customer_id": "C110",
+    "appliance": "Washing Machine",
+    "service_date": "TOMORROW",
+    "original_slot_id": "T03-S05",
+    "status": "BOOKED"
+  }
+]
